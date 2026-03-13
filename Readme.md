@@ -1,7 +1,7 @@
-# Student Management System (C++)
+# CampusCore (C++)
 
 ## 📌 Overview
-This project is a **console-based Student Management System** built in **C++**. It allows you to **add, search, and display** student information along with admission, academic, fee, and hostel/mess details. All data is persisted in **CSV files** for easy storage and retrieval.
+This project is a console-based Student Management System built in **C++**. It allows you to **add, search, and display** student information along with admission, academic, fee, and hostel/mess details. All data is persisted in **CSV files** for easy storage and retrieval.
 
 ## 🎯 Features
 - Add new students and their details (Admission, Academics, Fees, Hostel & Mess).
@@ -65,16 +65,16 @@ Below are examples of the CSV files used by this system:
 ## 🚀 How to Run
 1. Clone this repository:
 ```bash
-git clone https://github.com/nakshatra-dagwar/student-management-system.git
-cd student-management-system
+git clone https://github.com/nakshatra-dagwar/CampusCore.git
+cd CampusCore
 ```
 2. Compile the program:
 ```bash
-g++ main.cpp -o student_mgmt
+g++ main.cpp -o campus_core
 ```
 3. Run the executable:
 ```bash
-./student_mgmt
+./campus_core
 ```
 
 ## 📖 Usage
@@ -100,3 +100,4 @@ B.Tech CSE Student | IIIT Tiruchirappalli
 ---
 
 ✨ *If you like this project, give it a ⭐ on GitHub!*
+
